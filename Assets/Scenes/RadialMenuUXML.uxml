@@ -1,0 +1,8 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/Radial.uss?fileID=7433441132597879392&amp;guid=3c7ac82d7fdde5348b35f1f3dd3fc284&amp;type=3#Radial"/>
+    <RadialWheel data-source="project://database/Assets/Scripts/RadialAssetObject.asset?fileID=11400000&amp;guid=7a4fb447d27982778a70ef2952178138&amp;type=2#RadialAssetObject" data-source-path="Data" data="project://database/Assets/Scripts/RadialObject.asset?fileID=11400000&amp;guid=f22f0707d6501fe6cbf2b22fbfc484f2&amp;type=2#RadialObject" name="Radial" enabled="false" class="RadialWheel" style="height: 20%; width: 20%; display: none; position: absolute; top: 5%; bottom: 0%; left: 0%; transition-delay: 0s;">
+        <Bindings>
+            <ui:DataBinding property="Data" data-source="project://database/Assets/Scripts/RadialAssetObject.asset?fileID=11400000&amp;guid=7a4fb447d27982778a70ef2952178138&amp;type=2#RadialAssetObject" data-source-path="Data" binding-mode="ToTarget"/>
+        </Bindings>
+    </RadialWheel>
+</ui:UXML>

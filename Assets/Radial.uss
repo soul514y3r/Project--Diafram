@@ -1,0 +1,17 @@
+:root {
+}
+
+.RadialWheel {
+    rotate: 0;
+    transition-duration: 0.3s;
+    scale: 0.5 0.5;
+}
+
+.RadialWheel:enabled {
+    rotate: 360deg;
+    transition-duration: 0.3s, 0.3s;
+    transition-timing-function: ease-in-out, ease;
+    transition-property: rotate, scale;
+    transition-delay: 0s, 0s;
+    scale: none;
+}
