@@ -1,8 +1,11 @@
-using Unity.Burst.Intrinsics;
+
+using Unity.Scripting.LifecycleManagement;
 using UnityEngine;
+using UnityEngine.Events;
 using UnityEngine.InputSystem;
 using UnityEngine.UIElements;
 
+[NoAutoStaticsCleanup]
 public class RadialMenuScript : MonoBehaviour
 {
     public static bool RadialIsOpen {get; set;}
@@ -12,6 +15,7 @@ public class RadialMenuScript : MonoBehaviour
     public float Deadzone;
     PanelRenderer renderer;
     RadialWheel radial;
+    public RadialActions[] events;
     void Awake()
     {
         RadialOpenAction = InputSystem.actions.FindAction("Open Radial");
@@ -42,7 +46,13 @@ public class RadialMenuScript : MonoBehaviour
             screenpos.y = Screen.height - screenpos.y;
             Vector2 panelPos = RuntimePanelUtils.ScreenToPanel(radial.panel, screenpos);
             Vector2 pos = radial.WorldToLocal(panelPos) - radial.contentRect.center;
-            if(pos.magnitude < Deadzone) return;
+            if(pos.magnitude < Deadzone)
+            {
+            radial.style.display = DisplayStyle.None;
+            radial.SetEnabled(false);
+            RadialIsOpen = false;
+            return; 
+            } 
             
             int count = radial.Data.actions.Count;
             float angle = Mathf.Atan2(pos.x, -pos.y) * Mathf.Rad2Deg;
@@ -53,6 +63,7 @@ public class RadialMenuScript : MonoBehaviour
             
             radial.style.display = DisplayStyle.None;
             radial.SetEnabled(false);
+            events[indx].action.Invoke();
             RadialIsOpen = false;
         }
     }
@@ -64,6 +75,9 @@ public class RadialMenuScript : MonoBehaviour
         
         if(radial.style.display != DisplayStyle.Flex)
         {
+            radial.Data.actions.Clear();
+            radial.Data.actions.AddRange(events);
+            
             RadialIsOpen = true;
             Vector2 screenpos = Pointer.current.position.ReadValue();
             screenpos.y = Screen.height - screenpos.y;
@@ -82,5 +96,30 @@ public class RadialMenuScript : MonoBehaviour
     {
         radial = root.Q<RadialWheel>("Radial");
         radial.Data = (RadialMenuData)RadialObject;
+    }
+    void Update()
+    {
+        if(RadialIsOpen)
+        {
+            Vector2 screenpos = Pointer.current.position.ReadValue();
+            screenpos.y = Screen.height - screenpos.y;
+            Vector2 panelPos = RuntimePanelUtils.ScreenToPanel(radial.panel, screenpos);
+            Vector2 pos = radial.WorldToLocal(panelPos) - radial.contentRect.center;
+            if(pos.magnitude < Deadzone)
+            {
+            radial.indx = null;
+            radial.MarkDirtyRepaint();
+            return;  
+            } 
+            
+            int count = radial.Data.actions.Count;
+            float angle = Mathf.Atan2(pos.x, -pos.y) * Mathf.Rad2Deg;
+            angle = Mathf.Repeat(angle, 360);
+            float step = 360f / count;
+            int indx = Mathf.FloorToInt((angle + step / 2f) / step) % count;
+
+            radial.indx = indx;
+            radial.MarkDirtyRepaint();
+        }
     }
 }

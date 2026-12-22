@@ -300,7 +300,76 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RadialMenuScript
   RadialObject: {fileID: 11400000, guid: f22f0707d6501fe6cbf2b22fbfc484f2, type: 2}
-  Deadzone: 0
+  Deadzone: 50
+  events:
+  - action:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 519420035}
+          m_TargetAssemblyTypeName: CamScript, Assembly-CSharp
+          m_MethodName: SendToConsole
+          m_Mode: 5
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: Hewwo
+            m_BoolArgument: 0
+          m_CallState: 2
+    color: {r: 1, g: 0.6679427, b: 0, a: 1}
+    sprite: {fileID: -1031199798092804796, guid: 88524822f5fd19eae93949c5d3f88ab6, type: 3}
+  - action:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 519420035}
+          m_TargetAssemblyTypeName: CamScript, Assembly-CSharp
+          m_MethodName: SendToConsole
+          m_Mode: 5
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: Nuyes
+            m_BoolArgument: 0
+          m_CallState: 2
+    color: {r: 1, g: 0.6679427, b: 0, a: 1}
+    sprite: {fileID: 1242962067422908590, guid: 6587068447952e2fcb6988c52ca945a2, type: 3}
+  - action:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 519420035}
+          m_TargetAssemblyTypeName: CamScript, Assembly-CSharp
+          m_MethodName: SendToConsole
+          m_Mode: 5
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: Meuw
+            m_BoolArgument: 0
+          m_CallState: 2
+    color: {r: 1, g: 0.6679427, b: 0, a: 1}
+    sprite: {fileID: -5242159747966312718, guid: 70823376014b981ddb10ee1d6de3e191, type: 3}
+  - action:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 519420035}
+          m_TargetAssemblyTypeName: CamScript, Assembly-CSharp
+          m_MethodName: SendToConsole
+          m_Mode: 5
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: ejyes
+            m_BoolArgument: 0
+          m_CallState: 2
+    color: {r: 1, g: 0.6679427, b: 0, a: 1}
+    sprite: {fileID: -1031199798092804796, guid: 88524822f5fd19eae93949c5d3f88ab6, type: 3}
 --- !u!1 &319652662
 GameObject:
   m_ObjectHideFlags: 0

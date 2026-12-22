@@ -13,7 +13,11 @@ public class CamScript : MonoBehaviour
         iscam = false;
         Player = GameObject.Find("Player");
     }
-
+    public void SendToConsole(string str)
+    {
+        Debug.Log(str);
+    }
+    
     public void ToPos(Vector3 NewPos)
     {
         Vector3 pos = Camera.main.transform.position;
@@ -83,4 +87,14 @@ public class CamScript : MonoBehaviour
 
     }
 
+    
+
+}
+
+public static class Terminal
+{
+    public static void SendToConsole(string str)
+    {
+        Debug.Log(str);
+    }
 }

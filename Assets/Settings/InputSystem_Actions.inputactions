@@ -570,11 +570,33 @@
                 },
                 {
                     "name": "",
+                    "id": "1f03d1bf-780a-4081-a131-5bf32c71d26d",
+                    "path": "<Pen>/tip",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Keyboard&Mouse",
+                    "action": "Open Radial",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
                     "id": "f16f1f13-5d12-4b97-9d7b-8fc407e577fd",
                     "path": "<Mouse>/leftButton",
                     "interactions": "",
                     "processors": "",
                     "groups": ";Keyboard&Mouse",
+                    "action": "Close Radial",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "eb740d20-b3b8-4ad7-8c11-e530ebc8e5a6",
+                    "path": "<Pen>/tip",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
                     "action": "Close Radial",
                     "isComposite": false,
                     "isPartOfComposite": false

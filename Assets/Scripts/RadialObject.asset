@@ -15,13 +15,33 @@ MonoBehaviour:
   actions:
   - action:
       m_PersistentCalls:
-        m_Calls: []
-    color: {r: 1, g: 0, b: 0, a: 1}
+        m_Calls:
+        - m_Target: {fileID: 11500000, guid: 4f4d258f9c5d863a5843cc3107f67774, type: 3}
+          m_TargetAssemblyTypeName: 
+          m_MethodName: 
+          m_Mode: 1
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: 
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+    color: {r: 1, g: 0.54901963, b: 0, a: 1}
+    sprite: {fileID: -1031199798092804796, guid: 88524822f5fd19eae93949c5d3f88ab6, type: 3}
   - action:
       m_PersistentCalls:
         m_Calls: []
-    color: {r: 1, g: 1, b: 1, a: 1}
+    color: {r: 1, g: 0.54901963, b: 0, a: 1}
+    sprite: {fileID: -5242159747966312718, guid: 70823376014b981ddb10ee1d6de3e191, type: 3}
+  - action:
+      m_PersistentCalls:
+        m_Calls: []
+    color: {r: 1, g: 0.54901963, b: 0, a: 1}
+    sprite: {fileID: 1242962067422908590, guid: 6587068447952e2fcb6988c52ca945a2, type: 3}
   - action:
       m_PersistentCalls:
         m_Calls: []
     color: {r: 1, g: 0, b: 0, a: 1}
+    sprite: {fileID: 3684732902739343859, guid: 474ce57d7c1704418af05d72d996ae5e, type: 3}
