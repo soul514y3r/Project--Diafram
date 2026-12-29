@@ -1,0 +1,60 @@
+:root {
+}
+
+.unity-button {
+    background-color: rgb(17, 17, 17);
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+    color: rgb(23, 255, 0);
+    align-self: center;
+    width: 70%;
+    height: 30%;
+    font-size: 25px;
+}
+
+.unity-button:hover {
+    scale: 1.1 1.1;
+    transition-duration: 0.3s;
+}
+
+.unity-scroll-view {
+    transform-origin: top;
+    scale: 1 0;
+    transition-duration: 0.3s;
+}
+
+.unity-scroll-view:enabled {
+    transition-duration: 0.3s;
+    top: auto;
+    scale: 1 1;
+}
+
+.unity-label {
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+    background-color: rgb(0, 0, 0);
+    color: rgb(6, 255, 0);
+    font-size: 25px;
+    width: 25%;
+    height: 15%;
+    scale: 0 0;
+    transition-duration: 0.3s;
+}
+
+.unity-label:enabled {
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+    background-color: rgb(0, 0, 0);
+    color: rgb(6, 255, 0);
+    font-size: 25px;
+    width: 25%;
+    height: 15%;
+    scale: 1 1;
+    transition-duration: 0.3s;
+}

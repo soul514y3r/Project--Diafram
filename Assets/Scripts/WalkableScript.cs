@@ -30,13 +30,25 @@ public class WalkableScript : MonoBehaviour
     Coroutine Smoothing;
     InputAction ClickAction;
     Func<Vector2Int, bool> Walkable;
+    public Stats stats;
     
     void Awake()
     {
         if(tilemap == null)
-        tilemap = GameObject.Find("Tilemap").GetComponent<Tilemap>();
+        {
+            try {tilemap = GameObject.Find("Tilemap").GetComponent<Tilemap>();}
+            catch {Debug.LogError("No Tilemap for the pathfinding named Tilemap");}
+        }
+        
+
         if(Playermap == null)
-        Playermap = GameObject.Find("Player").GetComponent<Tilemap>();
+        {
+            try {Playermap = GameObject.Find("PlayerMap").GetComponent<Tilemap>();}
+            catch{Debug.LogError("No Tilemap for the Player named PlayerMap");}
+            
+        }
+        
+        
 
         ClickAction = InputSystem.actions.FindAction("ClickToMove", true);
         Walkable = new(p => tilemap.GetTile<WalkableTile>(new Vector3Int(p.x, p.y, 0)) != null);
@@ -54,6 +66,7 @@ public class WalkableScript : MonoBehaviour
     void PointerDown(InputAction.CallbackContext context)
     {
         if(RadialMenuScript.RadialIsOpen) return;
+        if(AssignPerkScript.isOpen) return;
 
         Vector2 screenPos = Pointer.current.position.ReadValue();
         Vector3 screenPosWithDepth = new(screenPos.x, screenPos.y, -Camera.main.transform.position.z);
@@ -128,5 +141,16 @@ public class WalkableScript : MonoBehaviour
     Vector3 ac = Vector3.Lerp(a, c, t);
     Vector3 cb = Vector3.Lerp(c, b, t);
     return Vector3.Lerp(ac, cb, t);
+    }
+
+    [ContextMenu("AddShooting10")]
+    void AddShooting10()
+    {
+        stats.skills.Shooting += 10;
+    }
+    [ContextMenu("AddLuck5")]
+    void AddLuck5()
+    {
+        stats.skills.Luck += 5;
     }
 }

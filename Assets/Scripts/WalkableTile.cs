@@ -7,3 +7,5 @@ public class WalkableTile : Tile
     public string tileTag;
     public bool isWalkable = true;
 }
+
+

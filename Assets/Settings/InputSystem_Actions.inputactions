@@ -125,6 +125,26 @@
                     "interactions": "Press(behavior=1)",
                     "initialStateCheck": false,
                     "priority": 0
+                },
+                {
+                    "name": "PointerDown",
+                    "type": "Button",
+                    "id": "42f0e8fc-9a19-4de5-9c1d-19b06edd712f",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "Press",
+                    "initialStateCheck": false,
+                    "priority": 0
+                },
+                {
+                    "name": "PerkUI",
+                    "type": "Button",
+                    "id": "7b17ab4e-3eaf-42e3-902d-03dbf3da680b",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "Press",
+                    "initialStateCheck": false,
+                    "priority": 0
                 }
             ],
             "bindings": [
@@ -598,6 +618,39 @@
                     "processors": "",
                     "groups": "",
                     "action": "Close Radial",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "17586536-0d59-4c86-95d9-a393bd30e221",
+                    "path": "<Mouse>/leftButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Keyboard&Mouse",
+                    "action": "PointerDown",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "aae840fe-7548-49f1-9d7b-2c31fe219f5c",
+                    "path": "<Pen>/tip",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Keyboard&Mouse",
+                    "action": "PointerDown",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "8e1e1c2a-9a68-45e4-aa8f-3d8e0a91853a",
+                    "path": "<Keyboard>/c",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Keyboard&Mouse",
+                    "action": "PerkUI",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }

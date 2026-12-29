@@ -1,0 +1,70 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False" authoring-id="-567682506">
+    <Style src="project://database/Assets/Editor/SkillEditor.uss?fileID=7433441132597879392&amp;guid=caadea53ca4e37c378ec027df9b896ed&amp;type=3#SkillEditor"/>
+    <ui:VisualElement name="Root" data-source-type="Stats, Assembly-CSharp" data-source="" style="flex-grow: 1;">
+        <ui:Slider label="Shooting" value="0" high-value="31" name="ShootingSlider" fill="false" direction="Horizontal" inverted="false" show-input-field="true" class="unity-base-slider__dragger">
+            <Bindings>
+                <ui:DataBinding property="value" data-source-type="Stats, Assembly-CSharp" data-source-path="skills.Shooting" binding-mode="TwoWay"/>
+            </Bindings>
+        </ui:Slider>
+        <ui:Slider label="Melee" value="0" high-value="31" name="MeleeSlider" fill="false" direction="Horizontal" inverted="false" show-input-field="true" class="unity-base-slider__dragger">
+            <Bindings>
+                <ui:DataBinding property="value" data-source-type="Stats, Assembly-CSharp" data-source-path="skills.Melee"/>
+            </Bindings>
+        </ui:Slider>
+        <ui:Slider label="Unarmed" value="0" high-value="31" name="UnarmedSlider" fill="false" direction="Horizontal" inverted="false" show-input-field="true" class="unity-base-slider__dragger">
+            <Bindings>
+                <ui:DataBinding property="value" data-source-type="Stats, Assembly-CSharp" data-source-path="skills.Unarmed" binding-mode="TwoWay"/>
+            </Bindings>
+        </ui:Slider>
+        <ui:Slider label="Speech" value="0" high-value="31" name="SpeechSlider" fill="false" direction="Horizontal" inverted="false" show-input-field="true" class="unity-base-slider__dragger">
+            <Bindings>
+                <ui:DataBinding property="value" data-source-type="Stats, Assembly-CSharp" data-source-path="skills.Speech"/>
+            </Bindings>
+        </ui:Slider>
+        <ui:Slider label="Aura" value="0" high-value="31" name="AuraSlider" fill="false" direction="Horizontal" inverted="false" show-input-field="true" class="unity-base-slider__dragger">
+            <Bindings>
+                <ui:DataBinding property="value" data-source-type="Stats, Assembly-CSharp" data-source-path="skills.Aura"/>
+            </Bindings>
+        </ui:Slider>
+        <ui:Slider label="Infiltration" value="0" high-value="31" name="InfilSlider" fill="false" direction="Horizontal" inverted="false" show-input-field="true" class="unity-base-slider__dragger">
+            <Bindings>
+                <ui:DataBinding property="value" data-source-type="Stats, Assembly-CSharp" data-source-path="skills.Infil"/>
+            </Bindings>
+        </ui:Slider>
+        <ui:Slider label="Intellect" value="0" high-value="31" name="IntSlider" fill="false" direction="Horizontal" inverted="false" show-input-field="true" class="unity-base-slider__dragger">
+            <Bindings>
+                <ui:DataBinding property="value" data-source-type="Stats, Assembly-CSharp" data-source-path="skills.Intellect"/>
+            </Bindings>
+        </ui:Slider>
+        <ui:Slider label="Tech" value="0" high-value="31" name="TechSlider" fill="false" direction="Horizontal" inverted="false" show-input-field="true" class="unity-base-slider__dragger">
+            <Bindings>
+                <ui:DataBinding property="value" data-source-type="Stats, Assembly-CSharp" data-source-path="skills.Tech"/>
+            </Bindings>
+        </ui:Slider>
+        <ui:Slider label="Medicine" value="0" high-value="31" name="MedSlider" fill="false" direction="Horizontal" inverted="false" show-input-field="true" class="unity-base-slider__dragger">
+            <Bindings>
+                <ui:DataBinding property="value" data-source-type="Stats, Assembly-CSharp" data-source-path="skills.Medicine"/>
+            </Bindings>
+        </ui:Slider>
+        <ui:Slider label="Strength" value="0" high-value="31" name="StrengthSlider" fill="false" direction="Horizontal" inverted="false" show-input-field="true" class="unity-base-slider__dragger">
+            <Bindings>
+                <ui:DataBinding property="value" data-source-type="Stats, Assembly-CSharp" data-source-path="skills.Strength"/>
+            </Bindings>
+        </ui:Slider>
+        <ui:Slider label="Constitution" value="0" high-value="31" name="ConSlider" fill="false" direction="Horizontal" inverted="false" show-input-field="true" class="unity-base-slider__dragger">
+            <Bindings>
+                <ui:DataBinding property="value" data-source-type="Stats, Assembly-CSharp" data-source-path="skills.Constitution"/>
+            </Bindings>
+        </ui:Slider>
+        <ui:Slider label="Acrobatics" value="0" high-value="31" name="AcroSlider" fill="false" direction="Horizontal" inverted="false" show-input-field="true" class="unity-base-slider__dragger">
+            <Bindings>
+                <ui:DataBinding property="value" data-source-type="Stats, Assembly-CSharp" data-source-path="skills.Acrobatics"/>
+            </Bindings>
+        </ui:Slider>
+        <ui:Slider label="Luck" value="0" high-value="15" name="LuckSlider" fill="false" direction="Horizontal" inverted="false" show-input-field="true" class="unity-base-slider__dragger">
+            <Bindings>
+                <ui:DataBinding property="value" data-source-type="Stats, Assembly-CSharp" data-source-path="skills.Luck"/>
+            </Bindings>
+        </ui:Slider>
+    </ui:VisualElement>
+</ui:UXML>
